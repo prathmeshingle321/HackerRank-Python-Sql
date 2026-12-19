@@ -1,0 +1,12 @@
+19-12-2026
+
+# Average of n numbers
+
+n = int(input())
+nums = input().split()
+
+addn = 0
+for i in nums:
+    addn += int(i)
+
+print(f"{addn/n:.2f}")
